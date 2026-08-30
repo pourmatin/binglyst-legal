@@ -1,14 +1,14 @@
-# Privacy Policy — Watchlog
+# Privacy Policy — Binglyst
 
 **Last updated:** August 2026
 
-This Privacy Policy describes how Watchlog ("the app", "we", "us") handles information when you use the Watchlog iOS application.
+This Privacy Policy describes how Binglyst ("the app", "we", "us") handles information when you use the Binglyst iOS application.
 
 ---
 
 ## What the app stores on your device
 
-Watchlog keeps your data on your device:
+Binglyst keeps your data on your device:
 
 - **Watch history and lists** — the shows and movies you track (Watching / Watchlist / Watched) and per-episode checkmarks, stored locally with Apple's SwiftData. This data is not uploaded to us and is not synced to a server.
 - **Account identity** — if you sign in (with Apple, Google, or an email account), your display name and email address are stored locally on the device. For email accounts, the password is salted and hashed and stored only in the device Keychain; we never see or transmit it.
@@ -24,7 +24,7 @@ Signing in is optional. Every core feature — tracking, search, recommendations
 
 ## Friends features (optional)
 
-If you use the Friends features, the app creates a public profile in the CloudKit public database containing a display name, a generated handle, and a pseudonymous identifier derived from your iCloud account (hashed — your Apple ID is not exposed). Watchlist items you choose to publish, follow requests, and shared-list activity are also stored there and are visible to other Watchlog users. You can delete this profile at any time (see Account deletion below).
+If you use the Friends features, the app creates a public profile in the CloudKit public database containing a display name, a generated handle, and a pseudonymous identifier derived from your iCloud account (hashed — your Apple ID is not exposed). Watchlist items you choose to publish, follow requests, and shared-list activity are also stored there and are visible to other Binglyst users. You can delete this profile at any time (see Account deletion below).
 
 ## Sign in with Apple / Google
 
@@ -48,7 +48,7 @@ In the app: **Account tab → Delete account**. This removes your sign-in creden
 
 ## Children
 
-Watchlog is not directed at children under 13 and does not knowingly collect personal information from children.
+Binglyst is not directed at children under 13 and does not knowingly collect personal information from children.
 
 ## Changes
 

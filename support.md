@@ -1,6 +1,6 @@
-# Watchlog — Support
+# Binglyst — Support
 
-Watchlog is an iPhone app for tracking what you watch, seeing when the next
+Binglyst is an iPhone app for tracking what you watch, seeing when the next
 episode of your shows drops, and getting recommendations from your watching
 history.
 
